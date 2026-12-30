@@ -3,8 +3,8 @@ import logging
 from aiogram import Bot, Dispatcher, types
 from aiogram.filters import Command
 from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton, WebAppInfo
-
-BOT_TOKEN = "9246878123:AAEqPZr0S5mm6FziI-cjmhKjV-DbldTRmJ8"
+import os
+BOT_TOKEN = os.environ.get("9246878123:AAEqPZr0S5mm6FziI-cjmhKjV-DbldTRmJ8")
 
 # ⬇️ СЮДА ВСТАВЬ ССЫЛКУ из шага 2 (обязательно с https://)
 APP_URL = "https://leanov.github.io/newyear/"
